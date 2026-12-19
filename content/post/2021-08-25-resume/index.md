@@ -38,7 +38,7 @@ ORCID: 0000-0002-4452-6851
   - Data collection, data wrangling & data analysis, "Male Teenage Reproductive Health Research in Qingdao"
 
 # Publications
- [1]	Yang X, Jin Y, Ma X, Sun K, Shi Y, Gan L, Zhou J, **Pang C**, Wang Y, Chen L, Wang H, Tian Z, Zhang S. Epidemiological and clinical characteristics of hospitalized patients with cardiomyopathies in China: a nationwide retrospective analysis[J]. BMC Public Health. 2026 Jul 10. doi: 10.1186/s12889-026-28501-y. Online ahead of print.
+ [1]	Yang X, Jin Y, Ma X, Sun K, Shi Y, Gan L, Zhou J, **Pang C**, Wang Y, Chen L, Wang H, Tian Z, Zhang S. Epidemiological and clinical characteristics of hospitalized patients with cardiomyopathies in China: a nationwide retrospective analysis. BMC Public Health, 26, 2766 (2026). https://doi.org/10.1186/s12889-026-28501-y
 
  [2]	山其君，肖淇铭，**庞成**，等. 西藏极高海拔地区世居居民健康体检指标特征：基于9998份体检报告的对比分析 [J]. 协和医学杂志, 2026, 17 (6): 1785-1796.
 
